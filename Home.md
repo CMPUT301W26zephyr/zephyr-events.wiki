@@ -16,3 +16,7 @@ Welcome to the zephyr-Event Lottery System wiki!
 - [Storyboards](Storyboards)
 - [CRC Cards](CRC-Cards)
 - [Work Distribution](Work-Distribution)
+
+***
+**Team Meetings**
+[[Meeting 1]]
