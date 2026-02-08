@@ -19,4 +19,4 @@ Welcome to the zephyr-Event Lottery System wiki!
 
 ***
 **Team Meetings**
-[[Meeting 1]]
+- [[Meeting 1]]
