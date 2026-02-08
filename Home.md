@@ -2,7 +2,7 @@ Welcome to the zephyr-Event Lottery System wiki!
 
 ***
 
-**Team Members: [NAME / GITHUB ACCOUNT]**
+**Team Members: [ Name / Github ]**
 * Shania Wen / ssshaniaw
 * Omar Mohamed / YaniXIV
 * Jason Hu / garbhj
