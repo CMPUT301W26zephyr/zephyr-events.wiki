@@ -18,10 +18,8 @@ Welcome to the zephyr-Event Lottery System wiki!
 - [CRC Cards](CRC-Cards)
 - [Work Distribution](Work-Distribution)
 
-***
-**Scrum Meetings**
-- [[Scrum Meeting 1]]
 
 ***
 **Team Meetings**
 - [[Meeting 1]]
+- [[Meeting 2]]
