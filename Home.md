@@ -19,5 +19,9 @@ Welcome to the zephyr-Event Lottery System wiki!
 - [Work Distribution](Work-Distribution)
 
 ***
+**Scrum Meetings**
+- [[Scrum Meeting 1]]
+
+***
 **Team Meetings**
 - [[Meeting 1]]
