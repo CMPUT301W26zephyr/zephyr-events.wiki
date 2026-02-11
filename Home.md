@@ -12,7 +12,7 @@ Welcome to the zephyr-Event Lottery System wiki!
 
 ***
 **Project Part 2 Deliverables**
-- [Product Backlog](Product-Backlog)
+- [Product Backlog](https://github.com/orgs/CMPUT301W26zephyr/projects/5/views/1)
 - [UI Mockups](UI-Mockups)
 - [Storyboards](Storyboards)
 - [CRC Cards](CRC-Cards)
