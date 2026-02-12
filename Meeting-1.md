@@ -13,7 +13,7 @@
 - [x] Shafin
 - [x] Omar
 
-## Topic Discussed
+## Topics Discussed
 
 - Role Assignment
   - UI Mockups & Storyboard Sequences
