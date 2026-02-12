@@ -1,4 +1,4 @@
-***Welcome to the Zephyr-Event Lottery System wiki!***
+**Welcome to the Zephyr-Event Lottery System wiki!**
 
 ***
 
@@ -10,7 +10,6 @@
 * Kyumin Park / frostrose17
 * Shafin Ahmed / shafin31
 
-***
 ## Project Part 2 Deliverables
 - [Product Backlog](https://github.com/orgs/CMPUT301W26zephyr/projects/5/views/1)
 - [UI Mockups](UI-Mockups)
@@ -18,8 +17,6 @@
 - [CRC Cards](CRC-Cards)
 - [Work Distribution](Work-Distribution)
 
-
-***
 ## Team Meetings
 - [[Meeting 1]]
 - [[Meeting 2]]
