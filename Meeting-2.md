@@ -13,10 +13,11 @@
 - [x] Shafin
 - [x] Omar
 
-## Topic Discussed
+## Topics Discussed
 
-- TA (Michelle) check up
-- User interface conforming to storyboard flow
+- TA (Michelle) check-up
+- Ensuring user interface is conforming to the storyboard flow
+- Roles and responsibilities for the remainder of the user interface
 
 ## Project Part 2 Progress
 
