@@ -23,7 +23,7 @@ In event details, add toggle button:
 * Send automatic notifications
 * Could have a toggle button in ‘edit event details’ for organizer to send automatic notification for any detail changes?
 
-**WOW factor ideas: **
+**WOW factor ideas:**
 * Admin statistics
 * Lottery Wheel animation 
 * Entrant Badges? Eg “Lucky Starter” (joined first event), “Persistent Participant” (entered 10 lotteries)
