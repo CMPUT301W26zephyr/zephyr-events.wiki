@@ -1,4 +1,16 @@
-Members present: ALL
+Date February 17, 2026
+Time: 2:00pm - 3:00pm
+Location: ONLINE
+
+## Attendance
+
+- [x] Saad
+- [x] Shania
+- [x] Emily
+- [x] Jason
+- [x] Shafin
+- [x] Omar
+
 
 ## Topics Discussed:
 
