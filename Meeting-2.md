@@ -27,5 +27,5 @@
 | Shafin | Storyboard draft (without UI) | Final storyboard with UI |
 | Shania | Finished UI screens for entrants | UI screens for organizer and admin |
 | Emily | | UI screens for organizer and admin |
-| Jason | | CRC cards |
-| Omar | | CRC cards |
+| Jason | Work on CRC cards, app architecture | CRC cards |
+| Omar | Work on CRC cards, app architecture | CRC cards |
