@@ -41,8 +41,8 @@ In event details, add toggle button:
 
 **Storyboard tasks:**
 (Saad and Shafin)
-Put storyboard together (entrants first)
+* Put storyboard together (entrants first)
 
 **Repo setup + Backend Initialization** 
 (Omar, Jason)
-Set up the project and start with coding/organizing classes
+* Set up the project and start with coding/organizing classes
