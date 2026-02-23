@@ -26,6 +26,6 @@
 | Saad | Storyboard draft (without UI) | Product Backlog, Final storyboard with UI |
 | Shafin | Storyboard draft (without UI) | Final storyboard with UI |
 | Shania | Finished UI screens for entrants | UI screens for organizer and admin |
-| Emily | | UI screens for organizer and admin |
+| Emily | Implemented edit features across all roles; Applied feedback from the last meeting and Discord. | UI screens for organizer and admin |
 | Jason | Work on CRC cards, app architecture | CRC cards |
 | Omar | Work on CRC cards, app architecture | CRC cards |
