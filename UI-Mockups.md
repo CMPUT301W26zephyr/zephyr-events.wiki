@@ -1,5 +1,15 @@
 # USER
 
+<table bgcolor="black" cellpadding="16">
+  <tr>
+    <td>
+      <font color="white"><b>USER</b></font><br/>
+      <img src="https://github.com/user-attachments/assets/74909ec6-11ec-4287-97b6-cda62262e616" width="120"/>
+      <img src="https://github.com/user-attachments/assets/091e18cc-b395-4dc4-a46f-def73bee6012" width="120"/>
+    </td>
+  </tr>
+</table>
+
 **Main Page**
 
 <div align="center" 
