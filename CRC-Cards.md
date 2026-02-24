@@ -2,7 +2,9 @@
 
 | User |  |
 | :---- | :---- |
-| Responsibilities: Holds data for a user profile:  device\_id, type (Admin, Organizer/Entrant (?)) name, email, phone number\*, contact info\*, opt out of notifications\*, location\* Provides getters and setters | Collaborators: UserRepository UserController |
+| Responsibilities: 
+Holds data for a user profile:  
+device\_id, type (Admin, Organizer/Entrant (?)) name, email, phone number\*, contact info\*, opt out of notifications\*, location\* Provides getters and setters | Collaborators: UserRepository UserController |
 
 | Event |  |
 | :---- | :---- |
