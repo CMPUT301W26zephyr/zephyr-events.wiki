@@ -1,1 +1,1 @@
-<img width="1500" height="2000" alt="Storyboard Final drawio" src="https://github.com/user-attachments/assets/436013f3-11da-44f3-a6d8-3e56573f8ab3" />
+<img width="2500" height="1500" alt="Storyboard Final drawio" src="https://github.com/user-attachments/assets/436013f3-11da-44f3-a6d8-3e56573f8ab3" />
