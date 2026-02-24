@@ -2,7 +2,8 @@
 
 **Main Page**
 
-<div align="center" style="white-space: nowrap;">
+<div align="center" 
+     style="white-space: nowrap; background-color: black; padding: 20px; border-radius: 12px;">
 
 <img src="https://github.com/user-attachments/assets/74909ec6-11ec-4287-97b6-cda62262e616" width="120"/>
 <img src="https://github.com/user-attachments/assets/091e18cc-b395-4dc4-a46f-def73bee6012" width="120"/>
@@ -15,7 +16,8 @@
 
 **Search**
 
-<div align="center" style="white-space: nowrap;">
+<div align="center" 
+     style="white-space: nowrap; background-color: black; padding: 20px; border-radius: 12px;">
 
 <img src="https://github.com/user-attachments/assets/4df94f74-972a-4879-a1f3-b43701955f19" width="120"/>
 <img src="https://github.com/user-attachments/assets/a9fbfacf-546f-45a3-9f56-3eff0d42e83b" width="120"/>
@@ -27,7 +29,8 @@
 
 **Enrollment-Waitlist-Confirmation**
 
-<div align="center" style="white-space: nowrap;">
+<div align="center" 
+     style="white-space: nowrap; background-color: black; padding: 20px; border-radius: 12px;">
 
 <img src="https://github.com/user-attachments/assets/a55b8144-50fb-4c37-9b98-d0746fc94d72" width="120"/>
 <img src="https://github.com/user-attachments/assets/4e8a9d54-49fa-45c1-b2f9-266bbabdab8b" width="120"/>
