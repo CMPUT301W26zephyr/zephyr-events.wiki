@@ -15,7 +15,6 @@
 - [UI Mockups](UI-Mockups)
 - [Storyboards](Storyboards)
 - [CRC Cards](CRC-Cards)
-- [Work Distribution](Work-Distribution)
 
 ## Team Meetings
 - [[Meeting 1]]
