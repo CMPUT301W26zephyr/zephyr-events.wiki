@@ -8,7 +8,7 @@
 
 - [x] Saad
 - [x] Shania
-- [ ] Emily
+- [x] Emily
 - [x] Jason
 - [ ] Shafin
 - [x] Omar
