@@ -8,9 +8,9 @@
 
 - [x] Saad
 - [x] Shania
-- [-] Emily
+- [ ] Emily
 - [x] Jason
-- [-] Shafin
+- [ ] Shafin
 - [x] Omar
 
 ## Topics Discussed
