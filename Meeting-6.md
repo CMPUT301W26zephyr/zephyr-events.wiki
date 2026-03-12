@@ -18,7 +18,7 @@
 Role discussion, event controller formatting, and organizer views
 
 Roles:
-- Jason - Do home screen, login screen, search 
+- Jason - Do home screen, login screen, search, user controller
 - Shania - fix menu bar consistency ‘add description for eventcontroller’
 - Omar -  Controllers 
 - Emily -  test cases, controller 
