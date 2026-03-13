@@ -17,9 +17,11 @@
 - [CRC Cards](CRC-Cards)
 
 ## Project Part 3 Deliverables
-- [Javadoc](Javadoc)
-- [UML Class Diagram](UML Class Diagram)
-- See Part 2 for up to date Product Backlog, UI Mockups, and Storyboard
+- [[Javadoc]]
+- [[UML Class Diagram]]
+- [[Revised UI Mockups]]
+- [[Revised Storyboard]]
+- See Part 2 for up-to-date Product Backlog
 
 ## Team Meetings
 - [[Meeting 1]]
