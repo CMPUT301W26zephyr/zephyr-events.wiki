@@ -20,7 +20,7 @@
 - [Product Backlog](https://github.com/orgs/CMPUT301W26zephyr/projects/5/views/1)
 - [[Javadoc]]
 - [[UML Class Diagram]]
-- [Revised UI Mockups](UI-Mockups -Project part 3)
+- [Revised UI Mockups](UI Mockups ‐Project part 3)
 - [[Revised Storyboard]]
 
 ## Team Meetings
