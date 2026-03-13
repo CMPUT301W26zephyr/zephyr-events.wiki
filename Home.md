@@ -12,7 +12,7 @@
 
 ## Project Part 2 Deliverables
 - [Product Backlog](https://github.com/orgs/CMPUT301W26zephyr/projects/5/views/1)
-- [UI Mockups](https://github.com/CMPUT301W26zephyr/zephyr-events/wiki/UI-Mockups-%E2%80%90Project-part-2)
+- [UI Mockups](UI-Mockups)
 - [Storyboard](Storyboard)
 - [CRC Cards](CRC-Cards)
 
