@@ -1,8 +1,7 @@
 # User
 
 
-**Main Page & Browse All Events**
-Main page has Search functionality
+**Main Page & Browse/Search All Events** 
 
 
 <img src="https://github.com/user-attachments/assets/72225588-a6aa-47d5-8b59-79a867cd3f00" width="600"/>
