@@ -19,7 +19,7 @@
 OVERALL: Clean everything up and organize 
 
 Roles:
-- Emily: Admin 
+- Emily: Admin role implementation
 - Jason: Convert to navigation graph, QR code scanner
 - Saad: Add new stories to backlog, implement notifications, convert the screens into fragments
 - Omar: Implement geolocation, map of users
