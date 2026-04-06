@@ -31,7 +31,7 @@
 
 **Generated QR code / View Location of Participants**
 
-<img src="https://github.com/user-attachments/assets/8afab1de-34c5-426f-b7c6-f4785280358a" width="500"/>
+<img src="https://github.com/user-attachments/assets/8afab1de-34c5-426f-b7c6-f4785280358a" width="450"/>
 
 
 # Admin
