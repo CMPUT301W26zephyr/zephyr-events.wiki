@@ -4,7 +4,7 @@
 
 
 **Main Page**
-<img src="https://github.com/user-attachments/assets/0a5d8a08-dd5e-4769-8470-35d685aca6b3" width="2000"/>
+<img src="https://github.com/user-attachments/assets/0a5d8a08-dd5e-4769-8470-35d685aca6b3" width="100%"/>
 
 **My Events Page & Notification**
 
@@ -31,7 +31,7 @@
 
 **Draw Event**
 
-<img src="https://github.com/user-attachments/assets/6d645577-2c70-423f-9dc5-5189cfd83d3e" width="1600"/>
+<img src="https://github.com/user-attachments/assets/6d645577-2c70-423f-9dc5-5189cfd83d3e" width="100%"/>
 
 
 **Generated QR code / View Location of Participants**
