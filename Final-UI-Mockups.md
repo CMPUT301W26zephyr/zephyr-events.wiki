@@ -4,7 +4,7 @@
 **Main Page**
 ![Main (1)](https://github.com/user-attachments/assets/0a5d8a08-dd5e-4769-8470-35d685aca6b3)
 
-**Search**
+**My Events Page & Notification**
 
 ![My Events Notification (2)](https://github.com/user-attachments/assets/4bda20fa-b552-4e44-b85f-a6aa43871d5f)
 
@@ -21,7 +21,7 @@
 
 ![Group 102044](https://github.com/user-attachments/assets/3362b7a9-ee54-4d1b-b949-7caa4ecb6aaa)
 
-**Draw Event-Notify**
+**Co-Organizer Features**
 ![Group 102045](https://github.com/user-attachments/assets/e77beedd-aa86-4ee6-b0a5-311bf3437cc8)
 
 **Comments Features**
