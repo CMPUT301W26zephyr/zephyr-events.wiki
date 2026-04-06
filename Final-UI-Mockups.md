@@ -18,15 +18,14 @@
 
 
 **Create-Edit Event form**
-<img width="3070" height="1380" alt="Group 102044" src="https://github.com/user-attachments/assets/9385a9f0-75a2-46bc-ac84-c585f2948c82" />
 
+![Group 102044](https://github.com/user-attachments/assets/3362b7a9-ee54-4d1b-b949-7caa4ecb6aaa)
 
 **Draw Event-Notify**
-<img width="2791" height="1392" alt="Group 102045" src="https://github.com/user-attachments/assets/a0209d5a-61e5-47b9-a068-329fe87189fa" />
-<img width="3269" height="1196" alt="Group 102047" src="https://github.com/user-attachments/assets/a8512e1f-554a-414e-bae9-0cea32d5e2f0" />
+![Group 102045](https://github.com/user-attachments/assets/e77beedd-aa86-4ee6-b0a5-311bf3437cc8)
+![Group 102047](https://github.com/user-attachments/assets/bd40a367-474f-47de-85be-e53b05a1ec4a)
 
 **Generated QR code / View Location of Participants**
-![Draw Event - Notify (2)](https://github.com/user-attachments/assets/81475bd0-883b-4099-b20f-f0aed039ea41)
 
 <img src="https://github.com/user-attachments/assets/5a491783-09a2-42a2-aae5-44a76d06a020" width="240"/>
 
@@ -35,7 +34,8 @@
 
 **Admin Features**
 
-<img width="2000" height="1000" alt="Group 102049" src="https://github.com/user-attachments/assets/64144b94-d9db-40b5-a68e-55a57b1cab6e" />
+![Group 102049](https://github.com/user-attachments/assets/a2b9597a-2df2-4aaa-96c1-4b6b96ec41db)
+
 
 
 
