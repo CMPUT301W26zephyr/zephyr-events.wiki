@@ -25,7 +25,7 @@
 
 ## Project Part 4 Deliverables
 - [Product Backlog](https://github.com/orgs/CMPUT301W26zephyr/projects/5/views/1)
-- [[Final Javadoc]]
+- [[Javadoc]]
 - [[Final UML Class Diagram]]
 - [[Final UI Mockups]]
 - [[Final Storyboard]]
