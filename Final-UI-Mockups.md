@@ -4,7 +4,7 @@
 
 
 **Main Page**
-![Main (1)](https://github.com/user-attachments/assets/0a5d8a08-dd5e-4769-8470-35d685aca6b3)
+<img src="https://github.com/user-attachments/assets/0a5d8a08-dd5e-4769-8470-35d685aca6b3" width="2000"/>
 
 **My Events Page & Notification**
 
@@ -31,7 +31,7 @@
 
 **Generated QR code / View Location of Participants**
 
-![View Event participant Map](https://github.com/user-attachments/assets/8afab1de-34c5-426f-b7c6-f4785280358a)
+<img src="https://github.com/user-attachments/assets/8afab1de-34c5-426f-b7c6-f4785280358a" width="500"/>
 
 
 # Admin
