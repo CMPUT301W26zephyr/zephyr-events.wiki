@@ -1,7 +1,7 @@
 # Meeting Minutes
 
 - Date: April 3, 2026
-- Time: 1:30 - 2:30
+- Time: 7:00pm - 8:00pm
 - Location: ONLINE
 
 ## Attendance
@@ -15,15 +15,15 @@
 
 
 ## Topics Discussed Overall:
-Tested geolocation
-Polish ui for filtering
-Admin password: 1324 (hardcoded, fix)
-Pop ups are inconsistent
-Image on ‘create event’, not being saved as images
-Terms and conditions for admin should be connected 
-Notification icon
-Event organizer on cards should be consistent (commenting, removing profile, should all be same icon)
-Unit tests (maybe around 100)
+- Tested geolocation
+- Polish ui for filtering
+- Admin password: 1324 (hardcoded, fix)
+- Pop ups are inconsistent
+- Image on ‘create event’, not being saved as images
+- Terms and conditions for admin should be connected 
+- Notification icon
+- Event organizer on cards should be consistent (commenting, removing profile, should all be same icon)
+- Unit tests (maybe around 100)
 
 Roles:
 
