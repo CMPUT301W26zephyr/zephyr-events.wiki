@@ -29,6 +29,9 @@
 **Comments Features**
 ![Group 102047](https://github.com/user-attachments/assets/bd40a367-474f-47de-85be-e53b05a1ec4a)
 
+**Draw Event**
+<img src="https://github.com/user-attachments/assets/0a5d8a08-dd5e-4769-8470-35d685aca6b3" width="500"/>
+
 **Generated QR code / View Location of Participants**
 
 <img src="https://github.com/user-attachments/assets/8afab1de-34c5-426f-b7c6-f4785280358a" width="450"/>
