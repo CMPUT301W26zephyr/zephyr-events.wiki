@@ -23,6 +23,8 @@
 
 **Draw Event-Notify**
 ![Group 102045](https://github.com/user-attachments/assets/e77beedd-aa86-4ee6-b0a5-311bf3437cc8)
+
+**Comments Features**
 ![Group 102047](https://github.com/user-attachments/assets/bd40a367-474f-47de-85be-e53b05a1ec4a)
 
 **Generated QR code / View Location of Participants**
