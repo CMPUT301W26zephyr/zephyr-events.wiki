@@ -30,7 +30,9 @@
 ![Group 102047](https://github.com/user-attachments/assets/bd40a367-474f-47de-85be-e53b05a1ec4a)
 
 **Draw Event**
-<img src="https://github.com/user-attachments/assets/0a5d8a08-dd5e-4769-8470-35d685aca6b3" width="500"/>
+
+<img src="https://github.com/user-attachments/assets/6d645577-2c70-423f-9dc5-5189cfd83d3e" width="1600"/>
+
 
 **Generated QR code / View Location of Participants**
 
