@@ -29,7 +29,8 @@
 
 **Generated QR code / View Location of Participants**
 
-<img src="https://github.com/user-attachments/assets/5a491783-09a2-42a2-aae5-44a76d06a020" width="240"/>
+![View Event participant Map](https://github.com/user-attachments/assets/8afab1de-34c5-426f-b7c6-f4785280358a)
+
 
 # Admin
 
